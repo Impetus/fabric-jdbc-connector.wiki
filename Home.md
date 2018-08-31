@@ -286,5 +286,16 @@ Chaincode path in above statement is relative path to <config folder>/src as all
 
 2. UPGRADE CHAINCODE assettransfer as 'assettransfer' WITH VERSION '2.0' UPGRADE ONLY
 
+---------------
 
+# 11. Create User
 
+User can be registered with Certificate Authority using below SQL statement.
+
+```
+CREATE USER <USER NAME> IDENTIFIED BY <SECRET> AFFILIATED TO <DEPARTMENT AFFILIATION>
+```
+This command can only be executed by user having admin privileges.
+
+**Examples:**
+1. Create user testuser identified by 'testpasswd' affiliated to org1.department1
